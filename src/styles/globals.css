@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Syne:wght@600;700;800&family=Literata:ital,opsz,wght@0,7..72,300;0,7..72,400;0,7..72,500;1,7..72,300&display=swap');
+
+/* ── Dark Theme ── */
+[data-theme="dark"] {
+  --bg-base:       #0a0c0b;
+  --bg-surface:    #0f1110;
+  --bg-raised:     #161918;
+  --bg-overlay:    #1c1f1d;
+  --bg-hover:      #222523;
+  --bg-input:      #161918;
+
+  --border-subtle:  #1a1d1b;
+  --border-default: #232623;
+  --border-strong:  #2e322e;
+  --border-focus:   #c8f060;
+
+  --text-primary:   #e2e8e2;
+  --text-secondary: #84938a;
+  --text-muted:     #485048;
+  --text-disabled:  #2a2e2a;
+  --text-inverse:   #0a0c0b;
+
+  --accent:         #c8f060;
+  --accent-hover:   #d4f578;
+  --accent-dim:     #7aad28;
+  --accent-bg:      rgba(200,240,96,0.05);
+  --accent-border:  rgba(200,240,96,0.14);
+
+  --warn:           #f07838;
+  --warn-bg:        rgba(240,120,56,0.07);
+  --warn-border:    rgba(240,120,56,0.18);
+
+  --error:          #e04040;
+  --error-bg:       rgba(224,64,64,0.07);
+  --error-border:   rgba(224,64,64,0.18);
+
+  --info:           #5aacf0;
+  --info-bg:        rgba(90,172,240,0.07);
+  --info-border:    rgba(90,172,240,0.18);
+
+  --success:        #50d090;
+  --success-bg:     rgba(80,208,144,0.07);
+  --success-border: rgba(80,208,144,0.18);
+
+  --yellow:         #f0c038;
+  --yellow-bg:      rgba(240,192,56,0.07);
+  --yellow-border:  rgba(240,192,56,0.18);
+
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.5);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.6);
+}
+
+/* ── Light Theme ── */
+[data-theme="light"] {
+  --bg-base:       #f4f6f3;
+  --bg-surface:    #ffffff;
+  --bg-raised:     #f0f2ef;
+  --bg-overlay:    #e8ebe6;
+  --bg-hover:      #e2e6e0;
+  --bg-input:      #ffffff;
+
+  --border-subtle:  #e4e8e2;
+  --border-default: #d8dcd6;
+  --border-strong:  #c8cdc6;
+  --border-focus:   #4a8a10;
+
+  --text-primary:   #1a1f1a;
+  --text-secondary: #4a5a4a;
+  --text-muted:     #8a9888;
+  --text-disabled:  #c0c8be;
+  --text-inverse:   #ffffff;
+
+  --accent:         #4a8a10;
+  --accent-hover:   #3a7000;
+  --accent-dim:     #6aaa30;
+  --accent-bg:      rgba(74,138,16,0.07);
+  --accent-border:  rgba(74,138,16,0.20);
+
+  --warn:           #c05a10;
+  --warn-bg:        rgba(192,90,16,0.07);
+  --warn-border:    rgba(192,90,16,0.20);
+
+  --error:          #b83030;
+  --error-bg:       rgba(184,48,48,0.07);
+  --error-border:   rgba(184,48,48,0.20);
+
+  --info:           #2070b8;
+  --info-bg:        rgba(32,112,184,0.07);
+  --info-border:    rgba(32,112,184,0.20);
+
+  --success:        #1a8050;
+  --success-bg:     rgba(26,128,80,0.07);
+  --success-border: rgba(26,128,80,0.20);
+
+  --yellow:         #b07010;
+  --yellow-bg:      rgba(176,112,16,0.07);
+  --yellow-border:  rgba(176,112,16,0.20);
+
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.14);
+}
+
+/* ── Shared tokens ── */
+:root {
+  --font-display: 'Syne', sans-serif;
+  --font-body:    'Literata', Georgia, serif;
+  --font-mono:    'DM Mono', 'Courier New', monospace;
+  --radius-sm: 3px;
+  --radius:    5px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --ease:      0.15s ease;
+  --ease-spring: cubic-bezier(0.34,1.56,0.64,1);
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html,body,#root { height:100%; overflow:hidden; }
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+button:disabled { cursor: not-allowed; }
+textarea, input { font-family: inherit; }
+
+::-webkit-scrollbar { width:4px; height:4px; }
+::-webkit-scrollbar-track { background:transparent; }
+::-webkit-scrollbar-thumb { background:var(--border-strong); border-radius:2px; }
+::-webkit-scrollbar-thumb:hover { background:var(--text-muted); }
